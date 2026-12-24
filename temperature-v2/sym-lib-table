@@ -1,0 +1,9 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "STM32C011F6P6")(type "KiCad")(uri "${KIPRJMOD}/lib/2025-09-10_21-26-10.kicad_sym")(options "")(descr ""))
+  (lib (name "Enepaq Cell")(type "KiCad")(uri "${KIPRJMOD}/lib/enepaq_cell.kicad_sym")(options "")(descr ""))
+  (lib (name "B1203s-1WR3")(type "KiCad")(uri "${KIPRJMOD}/lib/b120s1wr3.kicad_sym")(options "")(descr ""))
+  (lib (name "LM1117")(type "KiCad")(uri "${KIPRJMOD}/lib/LM1117MPX-3.3_NOPB.kicad_sym")(options "")(descr ""))
+  (lib (name "Wurth Elektronik")(type "KiCad")(uri "${KIPRJMOD}/lib/1769405241.kicad_sym")(options "")(descr ""))
+  (lib (name "ADM3052")(type "KiCad")(uri "${KIPRJMOD}/lib/adm3052.kicad_sym")(options "")(descr ""))
+)

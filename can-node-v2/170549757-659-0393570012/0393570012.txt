@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-04042024-069265";"";
+"REFERENCE";"393570012";"";
+"TraceParts.PartTitle";"Eurostyle Fixed Mount";"";
+"TraceParts.InstanceId";"90-04042024-0692652N3XX9WWY2MK673V115V3T3RA";"";
+"SUPPLIER";"Molex";"";
+"DESIGN";"3.50mm Pitch Beau Eurostyle Fixed Mount PCB Terminal Block, 12 Circuits";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.7";"";

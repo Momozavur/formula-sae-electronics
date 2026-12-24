@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SN65HVD231QDR")(type "KiCad")(uri "${KIPRJMOD}/SN65HVD231QDR.pretty")(options "")(descr ""))
+)
