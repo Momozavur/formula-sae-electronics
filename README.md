@@ -67,7 +67,7 @@ Six board designs built for the 2026 Yale Bulldogs Racing Formula SAE electric c
 
 ## Credits
 
-Built with Nicholas Huber, Byran Huang, [Kaloyan Dimitrov](https://github.com/kaloyankdimitrov), Gusty Jothaprasert, and the rest of the [Yale Bulldogs Racing](https://www.bulldogsracing.com) team.
+Built with Nicholas Huber, Byran Huang, Kaloyan Dimitrov, Gusty Jothaprasert, and the rest of the [Yale Bulldogs Racing](https://www.bulldogsracing.com) team.
 
 ## License
 
